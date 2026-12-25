@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Harshith
+# 👋 Hey, I'm Sai Sri Harshith
 
 ### Building Technology. Exploring Ideas. Solving Real-World Problems.
 
